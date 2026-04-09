@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Skill India",
+    "occupation": "Student",
+    "max_income": 1000000,
+    "documents": ["Aadhaar", "Markcard"],
+    "benefits": "Free skill training",
+    "steps": ["Register online"]
+  },
+  {
+    "name": "Startup Karnataka",
+    "occupation": "Business",
+    "max_income": 2000000,
+    "documents": ["Aadhaar", "Business Plan"],
+    "benefits": "Startup funding support",
+    "steps": ["Apply online"]
+  },
+  {
+    "name": "Mudra Loan",
+    "occupation": "Business",
+    "max_income": 1000000,
+    "documents": ["Aadhaar", "Bank Account"],
+    "benefits": "Low-interest business loan",
+    "steps": ["Apply through bank"]
+  },
+  {
+    "name": "Stand-Up India",
+    "occupation": "Business",
+    "max_income": 1500000,
+    "documents": ["Aadhaar", "Business Plan"],
+    "benefits": "Loan for entrepreneurs",
+    "steps": ["Apply via bank"]
+  },
+  {
+    "name": "Farmer Subsidy Scheme",
+    "occupation": "Farmer",
+    "max_income": 800000,
+    "documents": ["Aadhaar", "Land Records"],
+    "benefits": "Subsidy on fertilizers and seeds",
+    "steps": ["Apply at agriculture office"]
+  },
+  {
+    "name": "PM Kisan",
+    "occupation": "Farmer",
+    "max_income": 800000,
+    "documents": ["Aadhaar", "Land Records"],
+    "benefits": "₹6000 yearly financial support",
+    "steps": ["Register online"]
+  },
+  {
+    "name": "Crop Insurance Scheme",
+    "occupation": "Farmer",
+    "max_income": 900000,
+    "documents": ["Aadhaar", "Land Records"],
+    "benefits": "Insurance against crop loss",
+    "steps": ["Apply through bank"]
+  },
+  {
+    "name": "Senior Citizen Pension",
+    "occupation": "Senior",
+    "max_income": 500000,
+    "documents": ["Aadhaar"],
+    "benefits": "Monthly pension support",
+    "steps": ["Apply at local office"]
+  },
+  {
+    "name": "Health Insurance Scheme",
+    "occupation": "All",
+    "max_income": 800000,
+    "documents": ["Aadhaar"],
+    "benefits": "Free/low-cost medical treatment",
+    "steps": ["Register online"]
+  },
+  {
+    "name": "Student Scholarship",
+    "occupation": "Student",
+    "max_income": 600000,
+    "documents": ["Aadhaar", "Markcard"],
+    "benefits": "Financial support for education",
+    "steps": ["Apply through portal"]
+  },
+  {
+    "name": "Women Empowerment Scheme",
+    "occupation": "All",
+    "max_income": 700000,
+    "documents": ["Aadhaar"],
+    "benefits": "Financial aid for women",
+    "steps": ["Apply online"]
+  },
+  {
+    "name": "Self Employment Scheme",
+    "occupation": "Business",
+    "max_income": 1200000,
+    "documents": ["Aadhaar", "Business Plan"],
+    "benefits": "Support to start small business",
+    "steps": ["Apply via portal"]
+  },
+  {
+    "name": "Free Laptop Scheme",
+    "occupation": "Student",
+    "max_income": 500000,
+    "documents": ["Aadhaar", "Markcard"],
+    "benefits": "Free laptop for students",
+    "steps": ["Apply online"]
+  },
+  {
+    "name": "Housing Scheme",
+    "occupation": "All",
+    "max_income": 900000,
+    "documents": ["Aadhaar", "Income Certificate"],
+    "benefits": "Affordable housing support",
+    "steps": ["Apply via government portal"]
+  },
+  {
+    "name": "Unemployment Allowance",
+    "occupation": "All",
+    "max_income": 400000,
+    "documents": ["Aadhaar", "Income Certificate"],
+    "benefits": "Monthly allowance for unemployed",
+    "steps": ["Register online"]
+  }
+]

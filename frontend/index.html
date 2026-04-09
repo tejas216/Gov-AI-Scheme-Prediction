@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Gov AI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-r from-blue-100 to-purple-200 min-h-screen p-6">
+
+<div class="max-w-3xl mx-auto bg-white p-6 rounded-2xl shadow-xl">
+
+<h1 class="text-2xl font-bold text-center text-blue-600 mb-6">
+🚀 Government Scheme Assistant
+</h1>
+
+<input id="age" placeholder="Age" class="p-2 border w-full mb-2 rounded">
+<input id="income" placeholder="Income" class="p-2 border w-full mb-2 rounded">
+
+<select id="occupation" class="p-2 border w-full mb-2 rounded">
+<option>Student</option>
+<option>Business</option>
+<option>Farmer</option>
+<option>Senior</option>
+</select>
+
+<h3 class="mt-3 font-semibold">Documents</h3>
+
+<label><input type="checkbox" value="Aadhaar"> Aadhaar</label><br>
+<label><input type="checkbox" value="Markcard"> Markcard</label><br>
+<label><input type="checkbox" value="Business Plan"> Business Plan</label><br>
+<label><input type="checkbox" value="Land Records"> Land Records</label><br>
+
+<button onclick="analyze()" 
+class="mt-4 w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700">
+Analyze
+</button>
+
+<h2 id="best" class="mt-4 text-xl font-bold text-green-600"></h2>
+
+<div id="details"></div>
+
+<div id="ai" class="mt-4 bg-yellow-100 p-3 rounded"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
